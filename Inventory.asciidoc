@@ -1,6 +1,6 @@
 = Trauma ER =
 
-Inventory taken on 2015-02-19
+Inventory taken on 2015-02-19 at Shifa ER
 
 == Lights ==
 - Light box x 1 (main hall - non-functional)
@@ -43,3 +43,30 @@ Inventory taken on 2015-02-19
 - Criticare Systems 506DN
 - 4 x Riester Empire N (manual)
 - 1 x Portable manual
+
+== Autoclave==
+- Tutthauer 3850E
+- Homebrew?
+
+== Medical ER ==
+Inventory taken on 2015-02-19 at Shifa ER
+
+== Beds ==
+
+== Ventilators ==
+- 2 x Newport e360
+
+== ECGs ==
+- 2 x Cardioline Delta 60 Plus
+
+== Defib ==
+- Bexen Reanibex 700
+- Philips heartstart XL
+
+== Pulse oximeters ==
+- 2 x Medlab P-OX100L
+
+== Vital signs monitors ==
+- Nihon-Kohden PVM-2701
+- CMS 9000B
+- Mindray PM-9000
